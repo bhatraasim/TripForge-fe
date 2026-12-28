@@ -5,7 +5,7 @@ export const apiClient = axios.create({
   headers: {
     'Content-Type': 'application/json',
   },
-  timeout: 90000,
+  timeout: 290000,
 });
 
 export async function planTrip(input: PlannerInput): Promise<TripPlanResponse> {
